@@ -22,14 +22,14 @@ error.
 
 **Boeing Intelligence & Analytics** - Systems Engineer II and Scrum Master. Designed
 the program's Authoritative Data Source across three partner companies and cut
-executive briefing-prep time by 67%. Built a program tracker that rolls 10+
+executive briefing-prep time by 67%. Built a program tracker that rolls 20
 engineering teams' status and escalations into one dashboard for weekly leadership
 reviews. Shipped a live integration-risk dashboard used by chief engineers across
 three companies and six government organizations.
 
 **Tesla** - Industrial engineering. Identified dock-allocation and delivery-route
-changes worth several million dollars in savings and OPEX reduction and freed
-16,000 sq ft of floor space; built material-flow models for three shops covering
+changes worth several million dollars in savings and OPEX reduction that would
+free 16,000 sq ft of floor space; built material-flow models for three shops covering
 250+ parts.
 
 ## Featured
