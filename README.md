@@ -14,18 +14,17 @@ approve it. Hybrid search (pgvector embeddings plus full-text), and every model
 call is logged and capped by monthly cost.
 
 **Soltreya** - a solo side project (Mar to Jun 2026): AI quality management for
-regulated manufacturers. No customers; I stopped building it in June. Architected the WAT framework (Workflows, Agents,
+regulated manufacturers. No customers; I stopped building it in June. Built on the WAT framework (Workflows, Agents,
 Tools): markdown SOP workflows + deterministic Python tools + a Claude orchestrator
 that classifies each request and routes it to one of seven specialist agents. The
 design keeps AI in a scoped reasoning role so chained model steps don't compound
 error.
 
-**Boeing Intelligence & Analytics** - Systems Engineer II and Scrum Master. Designed
-the program's Authoritative Data Source across three partner companies and cut
-executive briefing-prep time by 67%. Built a program tracker that rolls 20
-engineering teams' status and escalations into one dashboard for weekly leadership
-reviews. Shipped a live integration-risk dashboard used by chief engineers across
-three companies and six government organizations.
+**Boeing Intelligence & Analytics** - Systems Engineer II and Scrum Master. Created
+the program's Authoritative Data Source and cut weekly briefing prep from about 90
+to 30 minutes. Replaced separate PowerPoint charts with one program tracker, now
+used by 20 teams. Gave chief engineers across three companies and six government
+organizations one view of integration risk.
 
 **Tesla** - Industrial engineering. Identified dock-allocation and delivery-route
 changes worth several million dollars in savings and OPEX reduction that would
